@@ -14,7 +14,7 @@ OKPad launches tokens straight into a Uniswap V3 pool on X Layer. Every token ha
 | **Docs** | [okpad.family/docs](https://okpad.family/docs) |
 | **X** | [@okpadfamily](https://x.com/okpadfamily) |
 | **Source** | [Okpadokx/okpad](https://github.com/Okpadokx/okpad) |
-| **Release** | [OKPad v1.6.0](https://github.com/Okpadokx/okpad/releases/tag/v1.6.0) · [All releases](https://github.com/Okpadokx/okpad/releases) |
+| **Release** | [Latest OKPad release](https://github.com/Okpadokx/okpad/releases/latest) · [All releases](https://github.com/Okpadokx/okpad/releases) |
 
 ## Verified V1.2 Contracts — X Layer Mainnet (`196`)
 
@@ -48,13 +48,13 @@ v1.6.0 test baseline, recorded on December 28, 2026:
 | Foundry contract tests | **235 passed, 0 failed**: 212 non-fork tests and 23 live X Layer Mainnet `196` fork tests |
 | Fuzzing | **18,000** fuzz runs across 18 fuzz tests, 0 failures |
 | Stateful invariants | **7** suites, **65,536** calls, all passed |
-| JavaScript / TypeScript tests | **216 passed, 0 failed**; 1 optional live CLI test skipped |
+| JavaScript / TypeScript tests | **224 passed, 0 failed**; 1 optional live CLI test skipped |
 | Dependency audit | **0** vulnerabilities reported by `npm audit` across all 6 workspaces (`web`, `sdk`, `cli`, `mcp`, `indexer`, `examples`) |
 | Live Mainnet `196` end-to-end | **21/21** transactions confirmed: launches, swaps, liquidity lock, fee collection, and holder dividends |
 
-The public CI workflows run the 212 non-fork Foundry tests, fuzzing, and invariant checks. The 23 live fork tests are run separately.
+The public CI workflows run the 212 non-fork Foundry tests, fuzzing, and invariant checks. The 23 live fork tests are run separately. Two additional live fork tests for V1.2 also passed; see the [V1.2 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_2_MAINNET_VERIFICATION.md).
 
-This is internal testing. **OKPad has not completed an independent third-party security audit.** The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.6.0 source includes later `LaunchMath` and related contract fixes that are not yet deployed to the live V1.2 contracts.
+This is internal testing. The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.6.0 source for all 6 deployed V1.2 core contracts, including `LaunchMath`, matches the live contracts byte for byte, as checked by [`scripts/verify-live-mainnet.mjs`](https://github.com/Okpadokx/okpad/blob/main/scripts/verify-live-mainnet.mjs).
 
 - [Security policy and disclosure](https://github.com/Okpadokx/okpad/blob/main/SECURITY.md)
 - [Security and coverage report](https://github.com/Okpadokx/okpad/blob/main/docs/SECURITY_AUDIT_REPORT.md)
