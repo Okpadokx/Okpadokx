@@ -41,20 +41,20 @@ The V1.2 factory supports **29 canonical [quote pairs](https://github.com/Okpado
 
 ## Testing and Security
 
-v1.6.0 test baseline, recorded on December 28, 2026:
+v1.6.1 test baseline, recorded on December 29, 2026:
 
 | Check | Result |
 | --- | --- |
-| Foundry contract tests | **235 passed, 0 failed**: 212 non-fork tests and 23 live X Layer Mainnet `196` fork tests |
-| Fuzzing | **18,000** fuzz runs across 18 fuzz tests, 0 failures |
+| Foundry contract tests | **248 passed, 0 failed**: 221 non-fork tests and 27 live X Layer Mainnet `196` fork tests |
+| Fuzzing | **22,000** fuzz runs across 22 fuzz tests, 0 failures |
 | Stateful invariants | **7** suites, **65,536** calls, all passed |
-| JavaScript / TypeScript tests | **224 passed, 0 failed**; 1 optional live CLI test skipped |
+| JavaScript / TypeScript tests | **229 passed, 0 failed**; 1 optional live CLI test skipped |
 | Dependency audit | **0** vulnerabilities reported by `npm audit` across all 6 workspaces (`web`, `sdk`, `cli`, `mcp`, `indexer`, `examples`) |
 | Live Mainnet `196` end-to-end | **21/21** transactions confirmed: launches, swaps, liquidity lock, fee collection, and holder dividends |
 
-The public CI workflows run the 212 non-fork Foundry tests, fuzzing, and invariant checks. The 23 live fork tests are run separately. Two additional live fork tests for V1.2 also passed; see the [V1.2 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_2_MAINNET_VERIFICATION.md).
+The public CI workflows run the 221 non-fork Foundry tests, fuzzing, and invariant checks. The 27 live fork tests, including the V1.2 live fork verification and the 29-quote fork matrix, are run separately; see the [V1.2 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_2_MAINNET_VERIFICATION.md).
 
-This is internal testing. The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.6.0 source for all 6 deployed V1.2 core contracts, including `LaunchMath`, matches the live contracts byte for byte, as checked by [`scripts/verify-live-mainnet.mjs`](https://github.com/Okpadokx/okpad/blob/main/scripts/verify-live-mainnet.mjs).
+This is internal testing. The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.6.1 source for all 6 deployed V1.2 core contracts, including `LaunchMath`, matches the live contracts byte for byte, as checked by [`scripts/verify-live-mainnet.mjs`](https://github.com/Okpadokx/okpad/blob/main/scripts/verify-live-mainnet.mjs).
 
 - [Security policy and disclosure](https://github.com/Okpadokx/okpad/blob/main/SECURITY.md)
 - [Security and coverage report](https://github.com/Okpadokx/okpad/blob/main/docs/SECURITY_AUDIT_REPORT.md)
