@@ -16,20 +16,20 @@ OKPad launches tokens straight into a Uniswap V3 pool on X Layer. Every token ha
 | **Source** | [Okpadokx/okpad](https://github.com/Okpadokx/okpad) |
 | **Release** | [Latest OKPad release](https://github.com/Okpadokx/okpad/releases/latest) · [All releases](https://github.com/Okpadokx/okpad/releases) |
 
-## Verified V1.2 Contracts — X Layer Mainnet (`196`)
+## Verified V1.4 Contracts — X Layer Mainnet (`196`)
 
-All 6 deployed V1.2 core contracts are Sourcify `exact_match` verified. The full deployment record is in the [V1.2 deployment manifest](https://github.com/Okpadokx/okpad/blob/main/deployments/xlayer-196.json).
+All 6 deployed V1.4 core contracts are Sourcify `exact_match` verified. The full deployment record is in the [V1.4 deployment manifest](https://github.com/Okpadokx/okpad/blob/main/deployments/xlayer-196.json).
 
 | Contract | Address | Sourcify | Explorer |
 | --- | --- | --- | --- |
-| `DirectLaunchFactory` | `0x9f86EE6bFb1A2b2f987e50b1278beD04ABc6571B` | [Exact Match](https://repo.sourcify.dev/196/0x9f86EE6bFb1A2b2f987e50b1278beD04ABc6571B) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x9f86EE6bFb1A2b2f987e50b1278beD04ABc6571B) |
-| `FeeRouter` | `0x14489bc7eD406bb64C21632Fb2A8B0c29C581eF1` | [Exact Match](https://repo.sourcify.dev/196/0x14489bc7eD406bb64C21632Fb2A8B0c29C581eF1) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x14489bc7eD406bb64C21632Fb2A8B0c29C581eF1) |
-| `LpLocker` | `0x2b04be3aD0A6Fef5fEa96F23490d693c3D68529c` | [Exact Match](https://repo.sourcify.dev/196/0x2b04be3aD0A6Fef5fEa96F23490d693c3D68529c) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x2b04be3aD0A6Fef5fEa96F23490d693c3D68529c) |
-| `TaxRouter` | `0x67F693f774667ee555c088ED2aa28C46Cb969bA5` | [Exact Match](https://repo.sourcify.dev/196/0x67F693f774667ee555c088ED2aa28C46Cb969bA5) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x67F693f774667ee555c088ED2aa28C46Cb969bA5) |
-| `HolderDividendFactory` | `0x4631D63bd7eF9bfcc6d51d03807f5cC173C53b74` | [Exact Match](https://repo.sourcify.dev/196/0x4631D63bd7eF9bfcc6d51d03807f5cC173C53b74) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x4631D63bd7eF9bfcc6d51d03807f5cC173C53b74) |
-| `HolderDividendPool` (implementation) | `0xD1Cdd33d78a774E97CdcE0a223D343001DD3E558` | [Exact Match](https://repo.sourcify.dev/196/0xD1Cdd33d78a774E97CdcE0a223D343001DD3E558) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0xD1Cdd33d78a774E97CdcE0a223D343001DD3E558) |
+| `DirectLaunchFactory` | `0xB168b75fb978f0133A414F75a351142eF78Af874` | [Exact Match](https://repo.sourcify.dev/196/0xB168b75fb978f0133A414F75a351142eF78Af874) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0xB168b75fb978f0133A414F75a351142eF78Af874) |
+| `FeeRouter` | `0x69C0ddEB1C230f26bDCfb15e9611E7d2e1203fa8` | [Exact Match](https://repo.sourcify.dev/196/0x69C0ddEB1C230f26bDCfb15e9611E7d2e1203fa8) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x69C0ddEB1C230f26bDCfb15e9611E7d2e1203fa8) |
+| `LpLocker` | `0x9eBF608FeD22f5C149784Ff2a11a1B62D36fd2Cb` | [Exact Match](https://repo.sourcify.dev/196/0x9eBF608FeD22f5C149784Ff2a11a1B62D36fd2Cb) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x9eBF608FeD22f5C149784Ff2a11a1B62D36fd2Cb) |
+| `TaxRouter` | `0xb88aE7D084ee1369A5b7ec60d62b9004eF2D5D9E` | [Exact Match](https://repo.sourcify.dev/196/0xb88aE7D084ee1369A5b7ec60d62b9004eF2D5D9E) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0xb88aE7D084ee1369A5b7ec60d62b9004eF2D5D9E) |
+| `HolderDividendFactory` | `0x0C4635D1e3af24586Bd7BEe1Bc1fdE0f1d1705Ca` | [Exact Match](https://repo.sourcify.dev/196/0x0C4635D1e3af24586Bd7BEe1Bc1fdE0f1d1705Ca) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0x0C4635D1e3af24586Bd7BEe1Bc1fdE0f1d1705Ca) |
+| `HolderDividendPool` (implementation) | `0xe36c8Bf16a20f5045173524D5b40Ab2f86549B5E` | [Exact Match](https://repo.sourcify.dev/196/0xe36c8Bf16a20f5045173524D5b40Ab2f86549B5E) | [OKX Explorer](https://www.okx.com/web3/explorer/xlayer/address/0xe36c8Bf16a20f5045173524D5b40Ab2f86549B5E) |
 
-The V1.2 factory supports **29 canonical [quote pairs](https://github.com/Okpadokx/okpad/blob/main/deployments/xlayer-196-quotes.json)**, selected against our [liquidity and compatibility criteria](https://github.com/Okpadokx/okpad/blob/main/docs/QUOTE_PAIR_CRITERIA.md).
+The V1.4 factory supports **29 canonical [quote pairs](https://github.com/Okpadokx/okpad/blob/main/deployments/xlayer-196-quotes.json)**, selected against our [liquidity and compatibility criteria](https://github.com/Okpadokx/okpad/blob/main/docs/QUOTE_PAIR_CRITERIA.md).
 
 ## Architecture
 
@@ -41,25 +41,27 @@ The V1.2 factory supports **29 canonical [quote pairs](https://github.com/Okpado
 
 ## Testing and Security
 
-v1.6.1 test baseline, recorded on December 29, 2026:
+v1.7.0 test baseline, recorded on December 29, 2026:
 
 | Check | Result |
 | --- | --- |
-| Foundry contract tests | **248 passed, 0 failed**: 221 non-fork tests and 27 live X Layer Mainnet `196` fork tests |
+| Foundry contract tests | **237 non-fork tests passed (0 failed)** across 28 suites in CI, plus live X Layer Mainnet `196` fork verification |
 | Fuzzing | **22,000** fuzz runs across 22 fuzz tests, 0 failures |
 | Stateful invariants | **7** suites, **65,536** calls, all passed |
 | JavaScript / TypeScript tests | **229 passed, 0 failed**; 1 optional live CLI test skipped |
 | Dependency audit | **0** vulnerabilities reported by `npm audit` across all 6 workspaces (`web`, `sdk`, `cli`, `mcp`, `indexer`, `examples`) |
 | Live Mainnet `196` end-to-end | **21/21** transactions confirmed: launches, swaps, liquidity lock, fee collection, and holder dividends |
 
-The public CI workflows run the 221 non-fork Foundry tests, fuzzing, and invariant checks. The 27 live fork tests, including the V1.2 live fork verification and the 29-quote fork matrix, are run separately; see the [V1.2 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_2_MAINNET_VERIFICATION.md).
+The public CI workflows run the 237 non-fork Foundry tests, fuzzing, and invariant checks. The 27 live fork tests, including the V1.4 live fork verification and the 29-quote fork matrix, are run separately; see the [V1.4 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_4_MAINNET_VERIFICATION.md).
 
-This is internal testing. The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.6.1 source for all 6 deployed V1.2 core contracts, including `LaunchMath`, matches the live contracts byte for byte, as checked by [`scripts/verify-live-mainnet.mjs`](https://github.com/Okpadokx/okpad/blob/main/scripts/verify-live-mainnet.mjs).
+This is internal testing. The 7 invariant suites also cover some contracts that exist only in source and are not deployed on Mainnet (V2 and the referral vault). The v1.7.0 source for all 6 deployed V1.4 core contracts, including `LaunchMath`, matches the live contracts byte for byte, as checked by [`scripts/verify-live-mainnet.mjs`](https://github.com/Okpadokx/okpad/blob/main/scripts/verify-live-mainnet.mjs).
 
 - [Security policy and disclosure](https://github.com/Okpadokx/okpad/blob/main/SECURITY.md)
 - [Security and coverage report](https://github.com/Okpadokx/okpad/blob/main/docs/SECURITY_AUDIT_REPORT.md)
 - [Audit readiness report and remaining risks](https://github.com/Okpadokx/okpad/blob/main/docs/AUDIT_READINESS_REPORT.md)
-- [V1.2 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_2_MAINNET_VERIFICATION.md)
+- [V1.4 live Mainnet verification](https://github.com/Okpadokx/okpad/blob/main/docs/V1_4_MAINNET_VERIFICATION.md)
+- [Internal security review history (V1.1 → V1.4 + app)](https://github.com/Okpadokx/okpad/blob/main/docs/INTERNAL_REVIEW_HISTORY.md)
+- [Risk-to-test map](https://github.com/Okpadokx/okpad/blob/main/docs/RISK_TO_TEST_MAP.md)
 - [Security workflow runs](https://github.com/Okpadokx/okpad/actions/workflows/security.yml)
 
 ## Contributing
